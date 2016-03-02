@@ -2,6 +2,7 @@
 ## Pre
 The doc for each week's meeting is created after the previous meeting ends, initialized with an Agenda header.
 Please add any points of discussion to the agenda during the week.
+When you add to the agenda, write your name in parens next to items you add. Items without names will be attributed to the owner of the next highest bullet point. This is so we know where discussion is coming from.
 
 ## During
 1) Everybody share one thought they had during the week!
