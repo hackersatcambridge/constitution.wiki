@@ -4,6 +4,8 @@ It is very straight forward to do this under users on the users page on the Goog
 
 At present, we are using Google Apps for Work (paid) which means we want to add emails only when it is necessary. As we use different technologies for internal communication, it is not necessary to add everyone to Google Apps. In the future, we hope to be approved for Google Apps for Nonprofits (free) which means we won't have to place limits on accounts.
 
+We have to pay for each user, so the number of users is limited. Until we move away from Google Domains, you will need to ask Jakub to increase the number of users.
+
 ## Groups
 
 The only accounts and inboxes that should exist are those for real people. If we want an outwards-facing email address for a context (eg sponsors@, team@, etc...), this should be done through **groups**. This will allow for a collaborative inbox that can have arbitrarily many people associated with it (and the groups UI if we ever want to use it).
