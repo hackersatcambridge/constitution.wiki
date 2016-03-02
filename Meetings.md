@@ -10,7 +10,7 @@ Please add any points of discussion to the agenda during the week.
 - Write answers for questions in a sub-bullet below the question.
 - Points of action should immediately be posted to Trello, and should be marked as posted to Trello once that is done.
 
-3) Team leaders go over general performance of team during week
+3) Team members receive feedback from each other.
 
 ## Post
 No edits to meeting notes post meeting, except typographical errors.
