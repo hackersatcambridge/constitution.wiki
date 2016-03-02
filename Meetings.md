@@ -9,11 +9,13 @@ If you see something on the agenda before meeting that has a FACTUAL answer, ple
 ## During
 1) Everybody share one thought they had during the week!
 
-2) Go down the agenda item-by-item.
+2) Review outstanding tasks on Trello.
+
+3) Go down the agenda item-by-item.
 - Write answers for questions in a sub-bullet below the question.
 - Points of action should immediately be posted to Trello, and should be marked as posted to Trello once that is done.
 
-3) Team members receive feedback from each other.
+4) Team members receive feedback from each other.
 
 ## Post
 No edits to meeting notes post meeting, except typographical errors.
