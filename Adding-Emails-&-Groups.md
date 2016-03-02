@@ -16,3 +16,7 @@ So whenever we want a new outwards facing, role-based email address:
 4. Allow the outside world to email to it. This is done by setting the "allow post" permission to public
 
 Make sure to give it a quick test from an external email address so we know everything is working correctly.
+
+## oldteam@hackcambridge.com
+
+This inbox will stick around for a while and is from an era when we did not obey the principle above. Log into it when you need to retrieve old emails. Eventually we will export the data somewhere else.
