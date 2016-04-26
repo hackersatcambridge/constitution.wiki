@@ -14,8 +14,3 @@ If you see something on the agenda before meeting that has a FACTUAL answer, ple
 3) Go down the agenda item-by-item.
 - Write answers for questions in a sub-bullet below the question.
 - Points of action should immediately be posted to Trello, and should be marked as posted to Trello once that is done.
-
-4) Team members receive feedback from each other.
-
-## Post
-No edits to meeting notes post meeting, except typographical errors.
